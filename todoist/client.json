@@ -1,7 +1,9 @@
 {
   "client_id": "https://eskimetalci.github.io/todoist/client.json",
-  "client_name": "Pomelo",
-  "client_uri": "https://eskimetalci.github.io/pomelo-docs/",
+  "client_name": "Pomelo by Meloflow",
+  "client_uri": "https://pomelo.meloflow.dev/",
+  "logo_uri": "https://pomelo.meloflow.dev/img/icon-256.png",
+  "policy_uri": "https://pomelo.meloflow.dev/privacy",
   "redirect_uris": ["https://eskimetalci.github.io/todoist/callback"],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
