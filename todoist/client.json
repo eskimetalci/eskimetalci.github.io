@@ -4,6 +4,7 @@
   "client_uri": "https://pomelo.meloflow.dev/",
   "logo_uri": "https://pomelo.meloflow.dev/img/icon-256.png",
   "policy_uri": "https://pomelo.meloflow.dev/privacy",
+  "contacts": ["support@pomelo.meloflow.dev"],
   "redirect_uris": ["https://eskimetalci.github.io/todoist/callback"],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
